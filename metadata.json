@@ -1,0 +1,6 @@
+{
+  "name": "BridgePulse Web GIS",
+  "description": "Hệ thống AI tại biên (TinyML) và Web GIS giám sát bất thường kết cấu cầu đường bộ, phát hiện xe quá tải bằng tín hiệu rung động và âm thanh chi phí thấp.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
